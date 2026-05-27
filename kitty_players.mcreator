@@ -1,0 +1,161 @@
+{
+  "mod_elements": [
+    {
+      "name": "EarModel",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "ear_model",
+      "metadata": {
+        "files": [
+          "src/main/java/kittyplayers/EarModel.java"
+        ]
+      }
+    },
+    {
+      "name": "EarLayer",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "ear_layer",
+      "metadata": {
+        "files": [
+          "src/main/java/kittyplayers/EarLayer.java"
+        ]
+      }
+    },
+    {
+      "name": "PlayerRendererMixin",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "player_renderer_mixin",
+      "metadata": {
+        "files": [
+          "src/main/java/kittyplayers/PlayerRendererMixin.java"
+        ]
+      }
+    },
+    {
+      "name": "Events",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "events",
+      "metadata": {
+        "files": [
+          "src/main/java/kittyplayers/Events.java"
+        ]
+      }
+    },
+    {
+      "name": "ClientEvents",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "client_events",
+      "metadata": {
+        "files": [
+          "src/main/java/kittyplayers/ClientEvents.java"
+        ]
+      }
+    },
+    {
+      "name": "CustomData",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "custom_data",
+      "metadata": {
+        "files": [
+          "src/main/java/kittyplayers/CustomData.java"
+        ]
+      }
+    },
+    {
+      "name": "KittyRenderState",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "kitty_render_state",
+      "metadata": {
+        "files": [
+          "src/main/java/kittyplayers/KittyRenderState.java"
+        ]
+      }
+    },
+    {
+      "name": "PlayerRenderStateMixin",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "player_render_state_mixin",
+      "metadata": {
+        "files": [
+          "src/main/java/kittyplayers/PlayerRenderStateMixin.java"
+        ]
+      }
+    },
+    {
+      "name": "TailModel",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "tail_model",
+      "metadata": {
+        "files": [
+          "src/main/java/kittyplayers/TailModel.java"
+        ]
+      }
+    },
+    {
+      "name": "TailLayer",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "tail_layer",
+      "metadata": {
+        "files": [
+          "src/main/java/kittyplayers/TailLayer.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {}
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/kittyplayers/KittyPlayersMod.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/resources/META-INF/neoforge.mods.toml"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "kitty_players",
+    "modName": "Kitty Players",
+    "version": "1.0.0",
+    "description": "Allows the player to equip cat ears / tail that can be white or black",
+    "author": "Spiderman31807, TTVSanityLosst",
+    "websiteURL": "https://www.curseforge.com/minecraft/mc-mods/kitty-players",
+    "license": "GNU General Public License version 3 (GPLv3)",
+    "serverSideOnly": false,
+    "modPicture": "kitty",
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.8",
+    "credits": "Code: Spiderman31807; Models, Textures \u0026 Animations: TTVSanityLosst",
+    "modElementsPackage": "kittyplayers"
+  },
+  "mcreatorVersion": 202500342611
+}

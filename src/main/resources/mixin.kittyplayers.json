@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "kittyplayers.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+  	"PlayerRendererMixin",
+  	"PlayerRenderStateMixin"
+  ],
+  "minVersion": "0.8"
+}
